@@ -1,13 +1,12 @@
-<!-- ====================  HEADER  ==================== -->
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=3500&pause=800&color=00E676&center=true&vCenter=true&width=600&lines=PLAYER+1+READY;Lucas+de+Oliveira;Backend+Developer+%7C+CS+Student" alt="Typing SVG" />
 
-**🇧🇷 Desenvolvedor Backend Júnior · 🇺🇸 Junior Backend Developer**
+**🇧🇷 Desenvolvedor Backend Júnior</br>
+🇺🇸 Junior Backend Developer**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU_LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU_EMAIL)
-[![Portfolio](https://img.shields.io/badge/Portfolio-00E676?style=for-the-badge&logo=githubpages&logoColor=black)](https://SEU_PORTFOLIO)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucasdeoliveira-dev/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucastota.lc@gmail.com)
 
 </div>
 
@@ -21,10 +20,10 @@
 | 🎓 **Guilda / Guild** | Ciência da Computação · UNESC | Computer Science · UNESC |
 | 📍 **Spawn** | Santa Catarina, Brasil | Santa Catarina, Brazil |
 | 🎯 **Main quest** | Construir APIs sólidas e bem testadas | Building solid, well-tested APIs |
-| 🌱 **Side quest** | _O que você está estudando agora_ | _What you're learning right now_ |
+| 🌱 **Side quest** | Conquistar uma vaga de dev backend júnior | Landing a junior backend developer role |
 
-> 🇧🇷 Curto transformar problemas em código limpo e organizado. Estou sempre buscando o próximo level-up.
-> 🇺🇸 I enjoy turning problems into clean, well-structured code. Always grinding for the next level-up.
+> **🇧🇷** Curto transformar problemas em código limpo e organizado. Estou sempre buscando o próximo level-up.<br>
+> **🇺🇸** I enjoy turning problems into clean, well-structured code. Always grinding for the next level-up.
 
 ---
 
@@ -52,9 +51,8 @@
 
 | Projeto / Project | Descrição / Description | Stack |
 |---|---|---|
-| [**nome-do-projeto**](https://github.com/lucasdeoliveira-dev/nome-do-projeto) | 🇧🇷 O que ele faz em uma frase · 🇺🇸 What it does in one sentence | `Java` `Spring Boot` `PostgreSQL` |
-| [**nome-do-projeto**](https://github.com/lucasdeoliveira-dev/nome-do-projeto) | 🇧🇷 ... · 🇺🇸 ... | `Node.js` `MySQL` |
-| [**nome-do-projeto**](https://github.com/lucasdeoliveira-dev/nome-do-projeto) | 🇧🇷 ... · 🇺🇸 ... | `C#` `MongoDB` |
+| [**OmniStock**](https://github.com/lucasdeoliveira-dev/OmniStock) | **🇧🇷** Sistema de controle de estoque com backup do banco de dados</br>**🇺🇸** Inventory management system with database backup | `Java` `Spring Boot` `PostgreSQL` |
+| [**SGEC**](https://github.com/lucasdeoliveira-dev/Sistema_de_gerenciamento_de_coworking) | **🇧🇷** Sistema de gestão de espaços comunitários da Abadeus</br>**🇺🇸** Community space management system for Abadeus | `JavaScript` `Node.js` `React` `MySQL` |
 
 ---
 
@@ -73,13 +71,6 @@
 
 <div align="center">
 
-### 🐍 Contribution Snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucasdeoliveira-dev/lucasdeoliveira-dev/output/github-snake-dark.svg" />
-  <img alt="snake" src="https://raw.githubusercontent.com/lucasdeoliveira-dev/lucasdeoliveira-dev/output/github-snake.svg" />
-</picture>
-
-<sub>🕹️ Thanks for visiting! · Valeu pela visita! — <i>GG WP</i></sub>
+<sub>🕹️ Valeu pela visita!</br>🕹️ Thanks for visiting!</sub>
 
 </div>
