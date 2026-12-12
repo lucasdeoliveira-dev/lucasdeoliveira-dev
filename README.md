@@ -1,32 +1,85 @@
-# 👩🏻‍💻 Lucas de Oliveira
+<!-- ====================  HEADER  ==================== -->
+<div align="center">
 
-**`Desenvolvedor FullStack`**
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=3500&pause=800&color=00E676&center=true&vCenter=true&width=600&lines=PLAYER+1+READY;Lucas+de+Oliveira;Backend+Developer+%7C+CS+Student" alt="Typing SVG" />
 
-Me chamo Lucas de Oliveira, tenho 20 anos e sou natural de Santa Catarina. Atualmente, estou cursando Ciência da Computação na UNESC. 
+**🇧🇷 Desenvolvedor Backend Júnior · 🇺🇸 Junior Backend Developer**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU_LINKEDIN)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU_EMAIL)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00E676?style=for-the-badge&logo=githubpages&logoColor=black)](https://SEU_PORTFOLIO)
+
+</div>
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+## 🎮 Player Info
 
-<img align="left" alt="Java" title="Java" width="30px" style="padding: 6px; margin-right: 8px; background-color: #f2f2f2; border-radius: 8px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
-<img align="left" alt="C#" title="C#" width="30px" style="padding: 6px; margin-right: 8px; background-color: #f2f2f2; border-radius: 8px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" />
-<img align="left" alt="Python" title="Python" width="30px" style="padding: 6px; margin-right: 8px; background-color: #f2f2f2; border-radius: 8px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-<img align="left" alt="JavaScript" title="JavaScript" width="30px" style="padding: 6px; margin-right: 8px; background-color: #f2f2f2; border-radius: 8px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
-<img align="left" alt="React" title="React" width="30px" style="padding: 6px; margin-right: 8px; background-color: #f2f2f2; border-radius: 8px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
-<img align="left" alt="PHP" title="PHP" width="30px" style="padding: 6px; margin-right: 8px; background-color: #f2f2f2; border-radius: 8px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" />
-<img align="left" alt="Laravel" title="Laravel" width="30px" style="padding: 6px; margin-right: 8px; background-color: #f2f2f2; border-radius: 8px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" />
-<img align="left" alt="HTML" title="HTML" width="30px" style="padding: 6px; margin-right: 8px; background-color: #f2f2f2; border-radius: 8px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
-<img align="left" alt="CSS" title="CSS" width="30px" style="padding: 6px; margin-right: 8px; background-color: #f2f2f2; border-radius: 8px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
-<img align="left" alt="Git Bash" title="Git Bash" width="30px" style="padding: 6px; margin-right: 8px; background-color: #f2f2f2; border-radius: 8px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
+| | 🇧🇷 Português | 🇺🇸 English |
+|---|---|---|
+| 🧙 **Classe / Class** | Desenvolvedor Backend | Backend Developer |
+| 🎓 **Guilda / Guild** | Ciência da Computação · UNESC | Computer Science · UNESC |
+| 📍 **Spawn** | Santa Catarina, Brasil | Santa Catarina, Brazil |
+| 🎯 **Main quest** | Construir APIs sólidas e bem testadas | Building solid, well-tested APIs |
+| 🌱 **Side quest** | _O que você está estudando agora_ | _What you're learning right now_ |
 
-<br clear="left">
-<br>
+> 🇧🇷 Curto transformar problemas em código limpo e organizado. Estou sempre buscando o próximo level-up.
+> 🇺🇸 I enjoy turning problems into clean, well-structured code. Always grinding for the next level-up.
 
-### 🗄️ Banco de Dados
+---
 
-<img align="left" alt="PostgreSQL" title="PostgreSQL" width="30px" style="padding: 6px; margin-right: 8px; background-color: #f2f2f2; border-radius: 8px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
-<img align="left" alt="MySQL" title="MySQL" width="30px" style="padding: 6px; margin-right: 8px; background-color: #f2f2f2; border-radius: 8px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" />
-<img align="left" alt="MongoDB" title="MongoDB" width="30px" style="padding: 6px; margin-right: 8px; background-color: #f2f2f2; border-radius: 8px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" />
+## 🛠️ Skill Tree
 
-<br/>
-<br/>
+**⚔️ Backend (main build)**
+
+<img src="https://skillicons.dev/icons?i=java,spring,cs,py,nodejs&theme=dark" />
+
+**🗄️ Databases**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark" />
+
+**🎨 Frontend (secondary build)**
+
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,html,css&theme=dark" />
+
+**🧰 Tools & DevOps**
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,idea&theme=dark" />
+
+---
+
+## 🗺️ Quest Log · Projetos em destaque / Featured projects
+
+| Projeto / Project | Descrição / Description | Stack |
+|---|---|---|
+| [**nome-do-projeto**](https://github.com/lucasdeoliveira-dev/nome-do-projeto) | 🇧🇷 O que ele faz em uma frase · 🇺🇸 What it does in one sentence | `Java` `Spring Boot` `PostgreSQL` |
+| [**nome-do-projeto**](https://github.com/lucasdeoliveira-dev/nome-do-projeto) | 🇧🇷 ... · 🇺🇸 ... | `Node.js` `MySQL` |
+| [**nome-do-projeto**](https://github.com/lucasdeoliveira-dev/nome-do-projeto) | 🇧🇷 ... · 🇺🇸 ... | `C#` `MongoDB` |
+
+---
+
+## 📊 Player Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=lucasdeoliveira-dev&show_icons=true&theme=radical&hide_border=true&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucasdeoliveira-dev&layout=compact&theme=radical&hide_border=true" />
+
+<img src="https://streak-stats.demolab.com?user=lucasdeoliveira-dev&theme=radical&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucasdeoliveira-dev/lucasdeoliveira-dev/output/github-snake-dark.svg" />
+  <img alt="snake" src="https://raw.githubusercontent.com/lucasdeoliveira-dev/lucasdeoliveira-dev/output/github-snake.svg" />
+</picture>
+
+<sub>🕹️ Thanks for visiting! · Valeu pela visita! — <i>GG WP</i></sub>
+
+</div>
